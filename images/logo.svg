@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="wing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a472ff"/>
+      <stop offset="50%" stop-color="#5ad4ff"/>
+      <stop offset="100%" stop-color="#ff7ac6"/>
+    </linearGradient>
+    <linearGradient id="wing2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff7ac6"/>
+      <stop offset="50%" stop-color="#a472ff"/>
+      <stop offset="100%" stop-color="#5ad4ff"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1c2f"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bg)"/>
+  <!-- butterfly body -->
+  <ellipse cx="100" cy="100" rx="4" ry="38" fill="#ededf3"/>
+  <circle cx="100" cy="62" r="6" fill="#ededf3"/>
+  <!-- antennae -->
+  <path d="M100 58 Q90 45 82 40" stroke="#ededf3" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M100 58 Q110 45 118 40" stroke="#ededf3" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="82" cy="40" r="2.5" fill="#ededf3"/>
+  <circle cx="118" cy="40" r="2.5" fill="#ededf3"/>
+  <!-- left wings -->
+  <path d="M96 80 Q50 55 30 85 Q20 110 45 118 Q70 120 96 105 Z" fill="url(#wing)" opacity="0.95"/>
+  <path d="M96 110 Q60 115 40 140 Q45 160 70 155 Q90 145 96 130 Z" fill="url(#wing2)" opacity="0.9"/>
+  <!-- right wings -->
+  <path d="M104 80 Q150 55 170 85 Q180 110 155 118 Q130 120 104 105 Z" fill="url(#wing2)" opacity="0.95"/>
+  <path d="M104 110 Q140 115 160 140 Q155 160 130 155 Q110 145 104 130 Z" fill="url(#wing)" opacity="0.9"/>
+  <!-- wing dots -->
+  <circle cx="55" cy="90" r="4" fill="#ededf3" opacity="0.7"/>
+  <circle cx="145" cy="90" r="4" fill="#ededf3" opacity="0.7"/>
+  <circle cx="65" cy="135" r="3" fill="#ededf3" opacity="0.6"/>
+  <circle cx="135" cy="135" r="3" fill="#ededf3" opacity="0.6"/>
+</svg>
